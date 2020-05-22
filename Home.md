@@ -45,22 +45,21 @@ Ibraimov Marlen
 
 
 ## Home Page
-![](images/greeting.jpg)
+![](https://github.com/Marlen1703/BackEnd_Final/blob/master/images/greeting.jpg)
 
 
 ## List Page
-![](images/list.jpg)
-
+![](https://github.com/Marlen1703/BackEnd_Final/blob/master/images/list.jpg)
 ## Add Book
-![](images/add.jpg)
+![](https://github.com/Marlen1703/BackEnd_Final/blob/master/images/add.jpg)
 
 
 ## Add Author
-![](images/add_author.jpg)
+![](https://github.com/Marlen1703/BackEnd_Final/blob/master/images/add_author.jpg)
 
 
 ## Request
-![](images/postman.jpg)
+![](https://github.com/Marlen1703/BackEnd_Final/blob/master/images/postman.jpg)
 
 
 
